@@ -36,11 +36,15 @@
                 "-DCMAKE_BUILD_TYPE=Release",
                 "-DCMAKE_INSTALL_LIBDIR=/app/lib",
                 "-DBUILD_SHARED_LIBS=ON",
-                "-DGOBJECT_INTROSPECTION=true",
-                "-DICAL_GLIB_VAPI=true",
-                "-DICAL_GLIB=true",
-                "-DICAL_BUILD_DOCS=false",
-                "-DWITH_CXX_BINDINGS=false"
+                "-DLIBICAL_GOBJECT_INTROSPECTION=true",
+                "-DLIBICAL_GLIB_VAPI=true",
+                "-DLIBICAL_GLIB=true",
+                "-DLIBICAL_BUILD_DOCS=false",
+                "-DLIBICAL_GLIB_BUILD_DOCS=false",
+                "-DLIBICAL_CXX_BINDINGS=false",
+                "-DLIBICAL_JAVA_BINDINGS=false",
+                "-DLIBICAL_BUILD_EXAMPLES=false",
+                "-DLIBICAL_BUILD_TESTING=false"
             ],
             "sources": [
                 {
