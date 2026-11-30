@@ -225,7 +225,7 @@
                 {
                     "type": "git",
                     "url": "https://github.com/alainm23/planify.git",
-                    "tag": "v4.21.0"
+                    "tag": "v4.21.1"
                 }
             ]
         }
