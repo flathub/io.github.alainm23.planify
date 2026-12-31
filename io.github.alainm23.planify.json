@@ -1,7 +1,7 @@
 {
     "app-id": "io.github.alainm23.planify",
     "runtime": "org.gnome.Platform",
-    "runtime-version": "50",
+    "runtime-version": "51",
     "sdk": "org.gnome.Sdk",
     "command": "io.github.alainm23.planify",
     "finish-args": [
@@ -98,27 +98,6 @@
                     "x-checker-data": {
                         "type": "gnome",
                         "name": "evolution-data-server"
-                    }
-                }
-            ]
-        },
-        {
-            "name": "libportal",
-            "buildsystem": "meson",
-            "config-opts": [
-                "-Dbackend-gtk4=enabled",
-                "-Ddocs=false",
-                "-Dtests=false"
-            ],
-            "sources": [
-                {
-                    "type": "git",
-                    "url": "https://github.com/flatpak/libportal.git",
-                    "tag": "0.11.0",
-                    "commit": "fc4d62cfe131e8494c82f597f92b2234d584c367",
-                    "x-checker-data": {
-                        "type": "git",
-                        "tag-pattern": "^([\\d.]+)$"
                     }
                 }
             ]
